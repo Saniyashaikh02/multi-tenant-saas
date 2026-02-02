@@ -1,0 +1,56 @@
+.tenant-select-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.tenant-select-card {
+  max-width: 420px;
+  width: 100%;
+}
+
+.tenant-select-card h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.35rem;
+}
+
+.tenant-select-subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0 0 1.5rem;
+}
+
+.tenant-select-list {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+
+.tenant-select-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.tenant-select-item:hover {
+  background: var(--surface-hover);
+}
+
+.tenant-name {
+  font-weight: 500;
+}
+
+.tenant-select-create {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
